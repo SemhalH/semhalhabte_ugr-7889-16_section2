@@ -1,0 +1,75 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+pubspec.lock
+*.lock
+build/
+.gradle/
+.fvm/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.swp
+*.swo
+*~
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db
+
+# Android
+android/.gradle/
+android/local.properties
+android/*.iml
+android/app/*.iml
+android/captures/
+android/.cxx/
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+ios/*.xcworkspace/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# MacOS
+macos/Flutter/GeneratedPluginRegistrant.swiftmacos/Podfile.lock
+macos/Pods/
+
+# Web
+.web_build/
+build/web/
+
+# Windows
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+
+# Linux
+linux/flutter/generated_plugins.cmake
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugin_registrant.h
+
+# Testingcoverage/
+.dart_tool/test/
+test/.test_cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Miscellaneous
+*.bak
+*.tmp*.temp
+*.cache
